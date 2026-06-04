@@ -80,6 +80,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
@@ -112,5 +113,6 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
