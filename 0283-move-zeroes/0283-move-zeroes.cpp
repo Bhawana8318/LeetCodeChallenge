@@ -1,19 +1,15 @@
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-    int j = 0;
+        int n = nums.size();
+        int s = 0; // pointer for placing non-zero elements
 
-    for(int i = 0; i < nums.size(); i++){
-        if(nums[i] != 0){
-            nums[j] = nums[i];
-            j++;
+        // Traverse the array
+        for (int i = 0; i < n; i++) {
+            if (nums[i] != 0) {
+                swap(nums[s], nums[i]);
+                s++;
+            }
         }
     }
-
-
-    while(j < nums.size()){
-        nums[j] = 0;
-        j++;
-    }
-}
 };
