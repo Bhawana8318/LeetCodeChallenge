@@ -47,6 +47,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0242-valid-anagram) |
@@ -85,6 +86,7 @@
 | [0015-3sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
@@ -130,4 +132,8 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
