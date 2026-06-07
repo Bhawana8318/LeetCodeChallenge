@@ -132,6 +132,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0061-rotate-list) |
+| [0206-reverse-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0237-delete-node-in-a-linked-list) |
 ## Stack
@@ -141,6 +142,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
 ## String Matching
 |  |
