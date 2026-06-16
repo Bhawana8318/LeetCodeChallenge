@@ -67,6 +67,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
+| [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
@@ -142,6 +143,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 ## Sliding Window
@@ -216,5 +218,6 @@
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
