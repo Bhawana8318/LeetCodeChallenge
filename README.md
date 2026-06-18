@@ -14,6 +14,7 @@
 | [0039-combination-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0015-3sum) |
+| [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
@@ -226,6 +228,7 @@
 | [0039-combination-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0216-combination-sum-iii) |
 <!---LeetCode Topics End-->
