@@ -13,6 +13,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -224,6 +225,7 @@
 | [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0216-combination-sum-iii) |
 <!---LeetCode Topics End-->
