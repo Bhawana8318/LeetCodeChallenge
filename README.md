@@ -190,6 +190,7 @@
 ## Stack
 |  |
 | ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
 ## Recursion
 |  |
@@ -231,4 +232,16 @@
 | [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0216-combination-sum-iii) |
+## Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 <!---LeetCode Topics End-->
