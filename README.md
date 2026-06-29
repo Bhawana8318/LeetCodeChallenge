@@ -265,6 +265,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -279,6 +280,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -296,6 +298,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0222-count-complete-tree-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -307,8 +310,10 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0098-validate-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
