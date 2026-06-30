@@ -148,6 +148,7 @@
 | [0012-integer-to-roman](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
+| [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1903-largest-odd-number-in-string) |
@@ -164,6 +165,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
+| [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 ## Sliding Window
@@ -256,6 +258,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0101-symmetric-tree) |
@@ -299,6 +302,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0101-symmetric-tree) |
@@ -334,6 +338,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0230-kth-smallest-element-in-a-bst) |
