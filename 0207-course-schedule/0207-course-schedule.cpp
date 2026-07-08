@@ -1,44 +1,37 @@
 class Solution {
 public:
+
+bool DetectCycle(int node , vector<vector<int>>&adj , vector<bool> &path , vector<bool>&visited){
+         visited[node] = 1;
+         path[node] = 1;
+          for(int j=0;j<adj[node].size() ; j++){
+                  if(path[adj[node] [j]])
+                    return 1;
+                  if(!visited[adj[node][j]] && DetectCycle(adj[node][j], adj, path , visited))
+                  return 1;
+   
+      }
+
+       path[node] =0;
+    return 0;
+}
+
+    // detect cycle in directed graph 
     bool canFinish(int numCourses, vector<vector<int>>& prerequisites) {
-        // 1. Build a fast adjacency list and track initial indegrees
+    
         vector<vector<int>> adj(numCourses);
-        vector<int> indegree(numCourses, 0);
-        
-        for (int i = 0; i < prerequisites.size(); i++) {
-            int course = prerequisites[i][0];
-            int prereq = prerequisites[i][1];
-            adj[prereq].push_back(course);  // Connection: prereq -> course
-            indegree[course]++;
+        for(int i = 0; i < prerequisites.size(); i++) {
+            int u = prerequisites[i][1];
+            int v = prerequisites[i][0];
+            adj[u].push_back(v); // Building the graph
         }
+        vector<bool> path(numCourses, 0);
+        vector<bool> visited(numCourses, 0);
         
-        // 2. Put all courses requiring zero prerequisites in the queue
-        queue<int> q;
-        for (int i = 0; i < numCourses; i++) {
-            if (indegree[i] == 0) {
-                q.push(i);
-            }
+        for(int i = 0; i < numCourses; i++){
+            if(!visited[i] && DetectCycle(i, adj, path , visited))
+                return 0; 
         }
-        
-        // 3. Process the queue using Kahn's algorithm
-        int completedCoursesCount = 0;
-        while (!q.empty()) {
-            int node = q.front();
-            q.pop();
-            completedCoursesCount++;
-            
-            // Reduce dependency counts for neighboring courses
-            for (int i = 0; i < adj[node].size(); i++) {
-                int neighbor = adj[node][i];
-                indegree[neighbor]--;
-                
-                if (indegree[neighbor] == 0) {
-                    q.push(neighbor);
-                }
-            }
-        }
-        
-        // If we processed all courses, no cycle exists!
-        return completedCoursesCount == numCourses;
+        return 1;
     }
 };
