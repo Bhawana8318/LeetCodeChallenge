@@ -290,6 +290,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
@@ -311,6 +312,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
@@ -336,6 +338,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
@@ -356,6 +359,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
