@@ -75,6 +75,7 @@
 | [0015-3sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0148-sort-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0242-valid-anagram) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -149,6 +151,7 @@
 | [0061-rotate-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
@@ -222,6 +225,7 @@
 | [0061-rotate-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
+| [0148-sort-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
@@ -391,6 +395,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0148-sort-list) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Graph Theory
 |  |
