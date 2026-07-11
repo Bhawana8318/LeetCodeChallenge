@@ -11,26 +11,33 @@
  */
 class Solution {
 public:
-    void pre(TreeNode *root, vector<int> &ans) {
-        if(root == NULL) return;
-         
-         // left
-        pre(root->left, ans);
-
-
-
-        // node
-        ans.push_back(root->val);
-
-       
-
-        // right
-        pre(root->right, ans);
-    }
-
+ // Morris inorder traversal
     vector<int> inorderTraversal(TreeNode* root) {
-        vector<int> ans;
-        pre(root, ans);
+        vector<int>ans;
+        while(root){
+        if(!root->left){
+            ans.push_back(root->val) ;
+            root = root->right;
+        }
+        // left part exist
+        else {
+            TreeNode *curr = root->left;
+            while(curr->right && curr->right != root){ //left doesnt exist
+                curr = curr->right;   
+            }
+            if(curr->right == NULL){
+                curr->right = root; // create link
+                root = root->left;  // move to left
+            }
+            else {// alrady traverse 
+            curr->right = NULL; // remove the link
+            ans.push_back(root->val); //note down the data
+            root= root->right; // move to right
+
+            }
+        }
+        }
+
         return ans;
     }
 };
