@@ -336,6 +336,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
@@ -380,6 +381,7 @@
 | [0207-course-schedule](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Search Tree
 |  |
@@ -410,6 +412,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
+| [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 ## Topological Sort
 |  |
 | ------- |
@@ -419,4 +422,8 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
