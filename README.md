@@ -261,6 +261,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
+| [1291-sequential-digits](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1291-sequential-digits) |
 ## Number Theory
 |  |
 | ------- |
