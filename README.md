@@ -179,6 +179,7 @@
 | [0012-integer-to-roman](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
@@ -200,6 +201,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
+| [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
@@ -297,6 +299,7 @@
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 ## Backtracking
 |  |
