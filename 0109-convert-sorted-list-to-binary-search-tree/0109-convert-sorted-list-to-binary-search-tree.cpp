@@ -20,21 +20,40 @@
  * };
  */
 class Solution {
-    TreeNode* build(vector<int>& arr, int l, int r) {
-        if (l > r) return nullptr;
-        int m = (l + r) / 2;
-        TreeNode* root = new TreeNode(arr[m]);
-        root->left = build(arr, l, m - 1);
-        root->right = build(arr, m + 1, r);
-        return root;
-    }
 public:
     TreeNode* sortedListToBST(ListNode* head) {
-        vector<int> arr;
-        while (head) {  // store value in an array first 
-            arr.push_back(head->val);
-             head = head->next;
-              }
-        return build(arr, 0, arr.size() - 1); // call this fun  
+        if (head == nullptr) return nullptr;
+        if (head->next == nullptr) return new TreeNode(head->val);
+
+        // Step 1: Find middle node
+        ListNode* prev = nullptr;
+        ListNode* slow = head;
+        ListNode* fast = head;
+
+        while (fast != nullptr && fast->next != nullptr) {
+            prev = slow;
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+
+        // slow is middle
+        if (prev != nullptr) {
+            prev->next = nullptr; // cut left half
+        }
+
+        // Step 2: Make middle node root
+        TreeNode* root = new TreeNode(slow->val);
+
+        // Step 3: Recursively build left subtree
+        if (slow != head) {
+            root->left = sortedListToBST(head);
+        } else {
+            root->left = nullptr;
+        }
+
+        // Step 4: Recursively build right subtree
+        root->right = sortedListToBST(slow->next);
+
+        return root;
     }
 };
