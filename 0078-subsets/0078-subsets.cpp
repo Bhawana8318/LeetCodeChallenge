@@ -11,6 +11,7 @@ public:
     // for Yes case ie accepting 
     temp.push_back(nums[index]);
     subseq(nums, index+1, n , ans , temp);
+    temp.pop_back();
 }
 vector<vector<int>>subsets(vector<int>&nums){
     vector<vector<int>>ans;
