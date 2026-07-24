@@ -380,6 +380,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
@@ -434,6 +435,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0994-rotting-oranges) |
 ## Binary Search Tree
@@ -467,6 +469,7 @@
 | [0207-course-schedule](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
 | ------- |
@@ -485,6 +488,7 @@
 | [0130-surrounded-regions](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Queue
 |  |
 | ------- |
