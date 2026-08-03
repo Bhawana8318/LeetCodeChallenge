@@ -264,6 +264,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
@@ -288,6 +289,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0021-merge-two-sorted-lists) |
+| [0024-swap-nodes-in-pairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
