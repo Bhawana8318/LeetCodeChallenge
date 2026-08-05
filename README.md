@@ -111,6 +111,7 @@
 | [0014-longest-common-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
@@ -199,6 +200,7 @@
 | [0009-palindrome-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
+| [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
@@ -527,6 +529,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Game Theory
 |  |
