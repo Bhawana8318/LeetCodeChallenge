@@ -382,6 +382,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
@@ -446,6 +447,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
@@ -482,6 +484,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
