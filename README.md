@@ -17,6 +17,7 @@
 | [0046-permutations](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
@@ -230,6 +231,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0860-lemonade-change) |
@@ -243,6 +245,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
