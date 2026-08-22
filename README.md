@@ -45,6 +45,7 @@
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
+| [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0860-lemonade-change) |
@@ -110,6 +111,7 @@
 | [0389-find-the-difference](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
+| [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [1331-rank-transform-of-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1331-rank-transform-of-an-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2785-sort-vowels-in-a-string) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -207,6 +209,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
+| [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -239,6 +242,7 @@
 | [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
+| [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0860-lemonade-change](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1903-largest-odd-number-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1903-largest-odd-number-in-string) |
@@ -289,6 +293,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
+| [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
