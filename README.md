@@ -134,6 +134,7 @@
 | [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0125-valid-palindrome) |
@@ -230,6 +231,7 @@
 | [0013-roman-to-integer](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
@@ -378,6 +380,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
@@ -584,6 +587,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Game Theory
 |  |
