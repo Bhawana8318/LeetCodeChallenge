@@ -49,6 +49,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0875-koko-eating-bananas) |
@@ -192,6 +193,7 @@
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
+| [0724-find-pivot-index](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1004-max-consecutive-ones-iii) |
