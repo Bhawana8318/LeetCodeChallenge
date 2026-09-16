@@ -21,6 +21,7 @@
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
+| [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
@@ -91,6 +92,7 @@
 | [0012-integer-to-roman](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0169-majority-element) |
@@ -598,6 +600,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0130-surrounded-regions) |
