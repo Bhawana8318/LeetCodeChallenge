@@ -1,46 +1,31 @@
 class Solution {
 public:
- vector <vector<int>> result;
- void twosum(vector<int> &nums , int target , int i , int j){
-    while(i < j){
-        if(nums[i] + nums[j] > target )
-            j--;
-            else if( nums[i] + nums[j] < target)
-            i++;
-
-            else{
-                while(i < j && nums[i] == nums[i+1]) i++;
-                while(i< j && nums[j] == nums[j-1]) j--;
-                result.push_back({-target , nums[i] , nums[j]});
-
-                i++;
-                j--;
-            }
-        
-    }
- }
-   vector<vector<int>> threeSum(vector<int>& nums) {
+    vector<vector<int>> threeSum(vector<int>& nums) {
+        vector<vector<int>> res;
+        sort(nums.begin(), nums.end()); // step 1: sort
         int n = nums.size();
-        if( n <3 ){
-            return {};
+
+        for (int i = 0; i < n; i++) {
+            // skip duplicate fixed elements
+            if (i > 0 && nums[i] == nums[i-1]) continue;
+
+            int left = i + 1, right = n - 1;
+            while (left < right) {
+                int sum = nums[i] + nums[left] + nums[right];
+                if (sum == 0) {
+                    res.push_back({nums[i], nums[left], nums[right]});
+                    left++;
+                    right--;
+                    // skip duplicates for left and right
+                    while (left < right && nums[left] == nums[left-1]) left++;
+                    while (left < right && nums[right] == nums[right+1]) right--;
+                } else if (sum < 0) {
+                    left++;
+                } else {
+                    right--;
+                }
+            }
         }
-        result.clear();
-
-        sort(begin(nums), end(nums));
-
-
-        // fixing one element n1
-
-       for(int i =0 ; i<n-2 ; i++){
-        if( i>0 &&nums[i] == nums[i-1]){
-            continue;
-        }
-        int n1 = nums[i];
-        int target = -n1 ;
-        twosum(nums , target , i+1 , n-1);
-
-       }
-       return result;
-    } 
-    
+        return res;
+    }
 };
