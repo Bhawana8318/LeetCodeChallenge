@@ -1,9 +1,10 @@
 class Solution {
-private:  //tabulation 
-    int solvefun(vector<int> &prices,int k)
+private: //space optimisation
+    int solveAns(vector<int> &prices,int k)
     {
         int n=prices.size();
-        vector<vector<int>> dp(n+1,vector<int> (2*k+1,0));
+        vector<int> curr(2*k+1,0);
+        vector<int> next(2*k+1,0);
 
 
         for(int index=n-1;index>=0;index--)
@@ -15,25 +16,25 @@ private:  //tabulation
                 if(opnum%2==0)
                     {
                        //buy allowed
-                       int buykaro=-prices[index]+dp[index+1][opnum+1];
-                       int skipkaro=0+dp[index+1][opnum];
+                       int buykaro=-prices[index]+next[opnum+1];
+                       int skipkaro=0+next[opnum];
                        profit=max(buykaro,skipkaro);            
                     }else
                     {
                        //sell allowed
-                       int sellkaro=+prices[index]+dp[index+1][opnum+1];
-                       int ignorekaro=0+dp[index+1][opnum];
+                       int sellkaro=+prices[index]+next[opnum+1];
+                       int ignorekaro=0+next[opnum];
                        profit=max(sellkaro,ignorekaro);            
                     }
-                       dp[index][opnum]=profit;
+                       curr[opnum]=profit;
             }
+            next=curr;
         }
 
-        return dp[0][0];
-    }
-
+        return next[0];
+    }    
 public:
     int maxProfit(int k, vector<int>& prices) {
-         return solvefun(prices,k);
+        return solveAns(prices,k);
     }
-};
+}; 
