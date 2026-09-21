@@ -1,26 +1,31 @@
 class Solution {
-public: // memoization code 
+public: //tabulation 
+    int maxProfit(vector<int>& prices) {
+        int n = prices.size();
 
-    int fun(int i,int buy,vector<int>&nums,vector<vector<int>>&dp){
-        if(i==nums.size()) 
-        return 0;
+        vector<vector<int>> dp(n + 1, vector<int>(2, 0));
 
-        long profit=0;
-        if(dp[i][buy]!=-1) 
-        return dp[i][buy];
-       
-        if(buy)
-            profit=max(-nums[i]+fun(i+1,0,nums,dp),fun(i+1,1,nums,dp));
-        else
-            profit=max(nums[i]+fun(i+1,1,nums,dp),fun(i+1,0,nums,dp));
+        for(int i = n - 1; i >= 0; i--) {
 
+            for(int buy = 1; buy >= 0; buy--) {
 
-        return dp[i][buy]=profit;
+                if(buy) {
+                    // Buy or Skip
+                    dp[i][buy] = max(
+                        -prices[i] + dp[i + 1][0],
+                        dp[i + 1][buy]
+                    );
+                }
+                else {
+                    // Sell or Skip
+                    dp[i][buy] = max(
+                        prices[i] + dp[i + 1][1],
+                        dp[i + 1][buy]
+                    );
+                }
+            }
+        }
+
+        return dp[0][1];
     }
-    int maxProfit(vector<int>& nums) {
-        int n=nums.size();
-        vector<vector<int>>dp(n,vector<int>(2,-1));
-        return fun(0,1,nums,dp);
-        
-    }
-};  
+};
