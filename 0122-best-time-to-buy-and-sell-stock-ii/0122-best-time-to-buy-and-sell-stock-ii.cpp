@@ -1,5 +1,6 @@
 class Solution {
-public:
+public: // memoization code 
+
     int fun(int i,int buy,vector<int>&nums,vector<vector<int>>&dp){
         if(i==nums.size()) 
         return 0;
@@ -13,7 +14,7 @@ public:
         else
             profit=max(nums[i]+fun(i+1,1,nums,dp),fun(i+1,0,nums,dp));
 
-            
+
         return dp[i][buy]=profit;
     }
     int maxProfit(vector<int>& nums) {
