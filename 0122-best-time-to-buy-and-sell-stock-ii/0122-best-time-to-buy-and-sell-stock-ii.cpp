@@ -1,11 +1,9 @@
 class Solution {
-public:
+public: //tabulation 
     int maxProfit(vector<int>& prices) {
-
         int n = prices.size();
 
-        vector<int> prev(2, 0);
-        vector<int> curr(2, 0);
+        vector<vector<int>> dp(n + 1, vector<int>(2, 0));
 
         for(int i = n - 1; i >= 0; i--) {
 
@@ -13,23 +11,21 @@ public:
 
                 if(buy) {
                     // Buy or Skip
-                    curr[buy] = max(
-                        -prices[i] + prev[0],
-                        prev[buy]
+                    dp[i][buy] = max(
+                        -prices[i] + dp[i + 1][0],
+                        dp[i + 1][buy]
                     );
                 }
                 else {
                     // Sell or Skip
-                    curr[buy] = max(
-                        prices[i] + prev[1],
-                        prev[buy]
+                    dp[i][buy] = max(
+                        prices[i] + dp[i + 1][1],
+                        dp[i + 1][buy]
                     );
                 }
             }
-
-            prev = curr;
         }
 
-        return prev[1];
+        return dp[0][1];
     }
 };
