@@ -1,36 +1,39 @@
 class Solution {
-private: 
-    int solves(int index,int opnum,int k, vector<int>& prices,vector<vector<int>> &dp)    
+private:  //tabulation 
+    int solvefun(vector<int> &prices,int k)
     {
-        if(index==prices.size()) return 0;
-        if(opnum==2*k) return 0;
+        int n=prices.size();
+        vector<vector<int>> dp(n+1,vector<int> (2*k+1,0));
 
-        if(dp[index][opnum]!=-1) return dp[index][opnum];
 
-        int profit=0;
-
-        if(opnum%2==0)
+        for(int index=n-1;index>=0;index--)
         {
-            //buy allowed
-                int buykaro=-prices[index]+solves(index+1,opnum+1,k,prices,dp);
-                int skipkaro=0+solves(index+1,opnum,k,prices,dp);
-                 profit=max(buykaro,skipkaro);            
-        }else
-        {
-            //sell allowed
-                int sellkaro=+prices[index]+solves(index+1,opnum+1,k,prices,dp);
-                int ignorekaro=0+solves(index+1,opnum,k,prices,dp);
-                profit=max(sellkaro,ignorekaro);            
+            for(int opnum=0;opnum<2*k;opnum++)
+            {
+                int profit=0;
+
+                if(opnum%2==0)
+                    {
+                       //buy allowed
+                       int buykaro=-prices[index]+dp[index+1][opnum+1];
+                       int skipkaro=0+dp[index+1][opnum];
+                       profit=max(buykaro,skipkaro);            
+                    }else
+                    {
+                       //sell allowed
+                       int sellkaro=+prices[index]+dp[index+1][opnum+1];
+                       int ignorekaro=0+dp[index+1][opnum];
+                       profit=max(sellkaro,ignorekaro);            
+                    }
+                       dp[index][opnum]=profit;
+            }
         }
-        return dp[index][opnum]=profit;
-    }    
+
+        return dp[0][0];
+    }
 
 public:
     int maxProfit(int k, vector<int>& prices) {
-
-         int n=prices.size();
-         vector<vector<int>> dp(n,vector<int> (2*k,-1));
-         return solves(0,0,k,prices,dp);
-
+         return solvefun(prices,k);
     }
 };
