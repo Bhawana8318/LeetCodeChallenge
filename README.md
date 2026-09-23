@@ -62,6 +62,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
+| [0643-maximum-average-subarray-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0835-image-overlap) |
@@ -341,6 +342,7 @@
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0219-contains-duplicate-ii) |
+| [0643-maximum-average-subarray-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0930-binary-subarrays-with-sum) |
