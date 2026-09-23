@@ -23,6 +23,7 @@
 | [0053-maximum-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0056-merge-intervals) |
+| [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
@@ -635,6 +636,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
@@ -658,6 +660,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
+| [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
