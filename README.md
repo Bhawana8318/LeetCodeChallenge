@@ -94,6 +94,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3355-zero-array-transformation-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3355-zero-array-transformation-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -270,6 +271,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
 ## Math
 |  |
 | ------- |
@@ -671,6 +673,7 @@
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
 ## Game Theory
 |  |
 | ------- |
