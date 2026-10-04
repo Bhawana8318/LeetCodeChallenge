@@ -125,6 +125,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -185,6 +186,7 @@
 | [0389-find-the-difference](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
+| [0567-permutation-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -272,6 +274,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
+| [0567-permutation-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0876-middle-of-the-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
@@ -357,6 +360,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
