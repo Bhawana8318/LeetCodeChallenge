@@ -1,10 +1,9 @@
-
-        class Solution {
+class Solution {
 public:
     int maxArea(vector<int>& height) {
-        int m = height.size();
+        int n = height.size();
         int l =0;
-        int r = m-1;
+        int r = n-1;
         int ans = 0;
 
         while(l<r) {
@@ -23,4 +22,3 @@ public:
        return ans; 
     }
 };
-    
