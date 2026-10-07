@@ -26,6 +26,7 @@
 | [0056-merge-intervals](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0063-unique-paths-ii) |
+| [0068-text-justification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
@@ -179,6 +180,7 @@
 | [0049-group-anagrams](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
@@ -696,6 +698,7 @@
 | [0043-multiply-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0043-multiply-strings) |
 | [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
+| [0068-text-justification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0068-text-justification) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
