@@ -186,6 +186,7 @@
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0097-interleaving-string) |
@@ -355,6 +356,7 @@
 | [0062-unique-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0118-pascals-triangle) |
