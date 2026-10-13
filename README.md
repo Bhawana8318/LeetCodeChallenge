@@ -103,6 +103,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3355-zero-array-transformation-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3355-zero-array-transformation-i) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -491,6 +492,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
 | [1291-sequential-digits](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1291-sequential-digits) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Number Theory
 |  |
 | ------- |
