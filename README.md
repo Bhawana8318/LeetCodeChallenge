@@ -578,6 +578,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
@@ -614,6 +615,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
@@ -651,6 +653,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
@@ -679,6 +682,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
