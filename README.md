@@ -588,6 +588,7 @@
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [2236-root-equals-sum-of-children](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -667,6 +668,7 @@
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [2236-root-equals-sum-of-children](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2236-root-equals-sum-of-children) |
 ## Breadth-First Search
 |  |
 | ------- |
