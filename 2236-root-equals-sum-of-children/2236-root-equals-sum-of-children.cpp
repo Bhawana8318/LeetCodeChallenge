@@ -10,14 +10,22 @@
  * };
  */
 
+
+
 class Solution {
 public:
     bool checkTree(TreeNode* root) {
-        if (root == nullptr) {
+        if (root == NULL)
             return false;
+
+        int left = root->left->val;
+        int right = root->right->val;
+
+        if (root->val == left + right) {
+            return true;
         }
 
-        return root->val ==
-               root->left->val + root->right->val;
+        return false;
     }
 };
+
