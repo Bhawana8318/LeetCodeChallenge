@@ -109,6 +109,7 @@
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3355-zero-array-transformation-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3355-zero-array-transformation-i) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3886-sum-of-sortable-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3903-smallest-stable-index-i) |
@@ -629,6 +630,7 @@
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
 | [0938-range-sum-of-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
 | ------- |
@@ -701,6 +703,7 @@
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1091-shortest-path-in-binary-matrix) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -759,6 +762,7 @@
 | [0835-image-overlap](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1091-shortest-path-in-binary-matrix) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
@@ -766,6 +770,7 @@
 | [0200-number-of-islands](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Queue
 |  |
 | ------- |
