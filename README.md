@@ -846,4 +846,8 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->
