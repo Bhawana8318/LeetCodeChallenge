@@ -243,6 +243,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
 | [0658-find-k-closest-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0658-find-k-closest-elements) |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -629,6 +630,7 @@
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0872-leaf-similar-trees](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
@@ -702,6 +704,7 @@
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [0965-univalued-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0965-univalued-binary-tree) |
@@ -746,6 +749,7 @@
 | [0207-course-schedule](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
@@ -850,4 +854,12 @@
 |  |
 | ------- |
 | [0197-rising-temperature](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0197-rising-temperature) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
