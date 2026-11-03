@@ -112,6 +112,7 @@
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3355-zero-array-transformation-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3355-zero-array-transformation-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3886-sum-of-sortable-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
 | [3903-smallest-stable-index-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3903-smallest-stable-index-i) |
@@ -352,6 +353,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3536-maximum-product-of-two-digits) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
 ## Greedy
 |  |
