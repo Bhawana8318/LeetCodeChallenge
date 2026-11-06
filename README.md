@@ -216,6 +216,7 @@
 | [0179-largest-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0179-largest-number) |
 | [0205-isomorphic-strings](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0316-remove-duplicate-letters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0316-remove-duplicate-letters) |
 | [0389-find-the-difference](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
@@ -563,6 +564,7 @@
 | [0089-gray-code](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0089-gray-code) |
 | [0113-path-sum-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0216-combination-sum-iii) |
+| [0257-binary-tree-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 ## Tree
 |  |
 | ------- |
@@ -594,6 +596,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
@@ -634,6 +637,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
@@ -678,6 +682,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
