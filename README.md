@@ -343,6 +343,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0223-rectangle-area) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
@@ -842,6 +843,7 @@
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0223-rectangle-area) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Combinatorics
 |  |
