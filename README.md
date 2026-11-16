@@ -353,6 +353,7 @@
 | [0223-rectangle-area](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0223-rectangle-area) |
 | [0263-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
@@ -832,6 +833,7 @@
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
 | [0877-stone-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 ## Bracket Sequences
 |  |
@@ -900,4 +902,20 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
