@@ -807,6 +807,7 @@
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
@@ -836,6 +837,7 @@
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Queue
 |  |
