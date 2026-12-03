@@ -41,6 +41,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -579,6 +580,7 @@
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0089-gray-code) |
+| [0136-single-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
