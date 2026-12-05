@@ -1,37 +1,42 @@
 class Solution {
-public: 
-    void dfs(int node, vector<vector<int>>& adjl, vector<int>& vis) {
-        vis[node] = 1;
-        for (auto it : adjl[node]) {
-            if (!vis[it]) {
-                dfs(it, adjl, vis);
-            }
-        }
-    }
-
+public:
     int findCircleNum(vector<vector<int>>& isConnected) {
-        int v = isConnected.size();
 
-        // matrix to adjacency list
-        vector<vector<int>> adjl(v);
-        for (int i = 0; i < v; i++) {
-            for (int j = 0; j < v; j++) {
-                if (isConnected[i][j] == 1 && i != j) {
-                    adjl[i].push_back(j);
-                    adjl[j].push_back(i);
+        int n = isConnected.size();
+
+        vector<bool> visited(n, 0);
+        int provinces = 0;
+
+        // Traverse all cities
+        for(int i = 0; i < n; i++) {
+
+            if(!visited[i]) {
+
+                provinces++;
+
+                // BFS initialization
+                queue<int> q;
+                q.push(i);
+                visited[i] = 1;
+
+                while(!q.empty()) {
+
+                    int node = q.front();
+                    q.pop();
+
+                    // Check all cities
+                    for(int j = 0; j < n; j++) {
+
+                        if(isConnected[node][j] == 1 && !visited[j]) {
+
+                            visited[j] = 1;
+                            q.push(j);
+                        }
+                    }
                 }
             }
         }
 
-        // count provinces using DFS
-        vector<int> vis(v, 0);
-        int cnt = 0;
-        for (int i = 0; i < v; i++) {
-            if (!vis[i]) {
-                cnt++;
-                dfs(i, adjl, vis);
-            }
-        }
-        return cnt;
+        return provinces;
     }
 };
