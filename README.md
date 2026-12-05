@@ -239,6 +239,7 @@
 | [0856-score-of-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1903-largest-odd-number-in-string) |
@@ -559,6 +560,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
 ## Enumeration
 |  |
 | ------- |
@@ -909,11 +911,13 @@
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
 | [3934-smallest-unique-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
 | [3934-smallest-unique-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3934-smallest-unique-subarray) |
 ## Binary Indexed Tree
 |  |
@@ -973,4 +977,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
+## Z Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->
