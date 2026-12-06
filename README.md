@@ -370,6 +370,7 @@
 | [0264-ugly-number-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
@@ -481,6 +482,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
+| [0367-valid-perfect-square](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0441-arranging-coins) |
