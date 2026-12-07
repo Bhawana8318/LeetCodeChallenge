@@ -83,6 +83,7 @@
 | [0875-koko-eating-bananas](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
+| [0905-sort-array-by-parity](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0905-sort-array-by-parity) |
 | [0930-binary-subarrays-with-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0994-rotting-oranges) |
@@ -189,6 +190,7 @@
 | [0455-assign-cookies](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0658-find-k-closest-elements) |
+| [0905-sort-array-by-parity](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0905-sort-array-by-parity) |
 | [1331-rank-transform-of-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -348,6 +350,7 @@
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0876-middle-of-the-linked-list) |
+| [0905-sort-array-by-parity](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0905-sort-array-by-parity) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
