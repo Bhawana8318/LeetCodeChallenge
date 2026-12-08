@@ -378,6 +378,7 @@
 | [0263-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+| [0326-power-of-three](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0441-arranging-coins) |
@@ -564,6 +565,7 @@
 | [0203-remove-linked-list-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
