@@ -113,6 +113,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
+| [2540-minimum-common-value](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2540-minimum-common-value) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -166,6 +167,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1748-sum-of-unique-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1748-sum-of-unique-elements) |
+| [2540-minimum-common-value](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -362,6 +364,7 @@
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
+| [2540-minimum-common-value](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2540-minimum-common-value) |
 ## Math
 |  |
 | ------- |
@@ -523,6 +526,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2302-count-subarrays-with-score-less-than-k) |
+| [2540-minimum-common-value](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2540-minimum-common-value) |
 | [3934-smallest-unique-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
 |  |
