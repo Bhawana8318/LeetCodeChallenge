@@ -248,6 +248,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
+| [0537-complex-number-multiplication](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0537-complex-number-multiplication) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0567-permutation-in-string) |
 | [0856-score-of-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0856-score-of-parentheses) |
@@ -398,6 +399,7 @@
 | [0441-arranging-coins](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
+| [0537-complex-number-multiplication](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0537-complex-number-multiplication) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
 | [0877-stone-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
@@ -891,6 +893,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0068-text-justification) |
+| [0537-complex-number-multiplication](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0537-complex-number-multiplication) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
