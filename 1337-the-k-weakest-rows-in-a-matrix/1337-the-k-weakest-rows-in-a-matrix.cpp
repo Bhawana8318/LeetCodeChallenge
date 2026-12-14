@@ -1,21 +1,30 @@
 class Solution {
 public:
     vector<int> kWeakestRows(vector<vector<int>>& mat, int k) {
+
         int n = mat.size();
         int m = mat[0].size();
 
         vector<pair<int,int>> ans;
 
         for(int i = 0; i < n; i++) {
-            int cnt = 0;
 
-            for(int j = 0; j < m; j++) {
-                if(mat[i][j] == 1) {
-                    cnt++;
+            int low = 0;
+            int high = m;
+
+            while(low < high) {
+
+                int mid = low + (high - low) / 2;
+
+                if(mat[i][mid] == 1) {
+                    low = mid + 1;
+                }
+                else {
+                    high = mid;
                 }
             }
 
-            ans.push_back({cnt, i});
+            ans.push_back({low, i});
         }
 
         sort(ans.begin(), ans.end());
