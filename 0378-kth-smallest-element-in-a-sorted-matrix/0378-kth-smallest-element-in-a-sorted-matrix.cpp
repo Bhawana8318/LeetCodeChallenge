@@ -2,19 +2,23 @@
 class Solution {
 public:
     int kthSmallest(vector<vector<int>>& matrix, int k) {
+
         int n = matrix.size();
 
-        int left = matrix[0][0];
-        int right = matrix[n - 1][n - 1];
+        // Search space: minimum and maximum values
+        int low = matrix[0][0];
+        int high = matrix[n-1][n-1];
 
-        while (left<=right) {
-            int mid = left + (right - left) / 2;
+        while (low < high) {
 
-            // Count how many elements are <= mid
+            int mid = low + (high - low) / 2;
+
             int count = 0;
 
+            // Count elements <= mid
             for (int i = 0; i < n; i++) {
                 for (int j = 0; j < n; j++) {
+
                     if (matrix[i][j] <= mid) {
                         count++;
                     }
@@ -22,13 +26,13 @@ public:
             }
 
             if (count < k) {
-                 left=mid+1;
-            
-            } else {
-               right = mid-1 ;
+                low = mid + 1;
+            }
+            else {
+                high = mid;
             }
         }
 
-        return left;
+        return low;
     }
 };
