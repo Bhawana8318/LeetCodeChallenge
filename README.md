@@ -577,6 +577,7 @@
 | [0496-next-greater-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0503-next-greater-element-ii) |
 | [0856-score-of-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -836,6 +837,7 @@
 | [0316-remove-duplicate-letters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0503-next-greater-element-ii) |
+| [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Segment Tree
 |  |
@@ -922,6 +924,7 @@
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0173-binary-search-tree-iterator) |
 | [0303-range-sum-query-immutable](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 ## Iterator
 |  |
 | ------- |
@@ -1027,4 +1030,8 @@
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1392-longest-happy-prefix) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
