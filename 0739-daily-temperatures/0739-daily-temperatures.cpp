@@ -1,20 +1,24 @@
-
 class Solution {
 public:
     vector<int> dailyTemperatures(vector<int>& temperatures) {
         int n = temperatures.size();
+
         vector<int> ans(n, 0);
-        stack<int> s;
+        stack<int> st;
 
         for (int i = 0; i < n; i++) {
-            while (!s.empty() &&
-                   temperatures[i] > temperatures[s.top()]) {
-                int prev = s.top();
-                ans[prev] = i - prev;
-                s.pop();
+
+            while (!st.empty() &&
+                   temperatures[st.top()] < temperatures[i]) {
+
+                int j = st.top();
+
+                ans[j] = i - j;
+
+                st.pop();
             }
 
-            s.push(i);
+            st.push(i);
         }
 
         return ans;
