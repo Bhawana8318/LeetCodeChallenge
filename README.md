@@ -79,6 +79,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0713-subarray-product-less-than-k) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0724-find-pivot-index](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0860-lemonade-change) |
@@ -576,6 +577,7 @@
 | [0316-remove-duplicate-letters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0856-score-of-parentheses) |
 | [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -837,6 +839,7 @@
 | [0316-remove-duplicate-letters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0901-online-stock-span) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Segment Tree
