@@ -61,6 +61,7 @@
 | [0283-move-zeroes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0303-range-sum-query-immutable) |
+| [0313-super-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0313-super-ugly-number) |
 | [0347-top-k-frequent-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -398,6 +399,7 @@
 | [0263-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0292-nim-game) |
+| [0313-super-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0313-super-ugly-number) |
 | [0326-power-of-three](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0367-valid-perfect-square) |
@@ -468,6 +470,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0198-house-robber) |
 | [0264-ugly-number-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0264-ugly-number-ii) |
+| [0313-super-ugly-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0313-super-ugly-number) |
 | [0410-split-array-largest-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0718-maximum-length-of-repeated-subarray) |
