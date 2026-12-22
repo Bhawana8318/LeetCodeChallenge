@@ -177,6 +177,7 @@
 | [2540-minimum-common-value](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2540-minimum-common-value) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3934-smallest-unique-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
@@ -217,6 +218,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3536-maximum-product-of-two-digits](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3886-sum-of-sortable-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## String
@@ -272,6 +274,7 @@
 | [2785-sort-vowels-in-a-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2785-sort-vowels-in-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -308,6 +311,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0451-sort-characters-by-frequency) |
 | [1267-count-servers-that-communicate](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1267-count-servers-that-communicate) |
 | [1748-sum-of-unique-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1748-sum-of-unique-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Quickselect
 |  |
@@ -448,6 +452,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1903-largest-odd-number-in-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Trie
