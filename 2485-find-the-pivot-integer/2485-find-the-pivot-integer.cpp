@@ -1,24 +1,12 @@
 class Solution {
 public:
     int pivotInteger(int n) {
-        vector<int> prefix(n + 1, 0);
-        vector<int> suffix(n + 2, 0);
+        int total = n * (n + 1) / 2;
 
-        // Prefix sum
-        for(int i = 1; i <= n; i++) {
-            prefix[i] = prefix[i - 1] + i;
-        }
+        int x = sqrt(total);
 
-        // Suffix sum
-        for(int i = n; i >= 1; i--) {
-            suffix[i] = suffix[i + 1] + i;
-        }
-
-        // Find pivot integer
-        for(int i = 1; i <= n; i++) {
-            if(prefix[i] == suffix[i]) {
-                return i;
-            }
+        if(x * x == total) {
+            return x;
         }
 
         return -1;
