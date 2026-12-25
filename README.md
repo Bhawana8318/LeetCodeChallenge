@@ -422,6 +422,7 @@
 | [0509-fibonacci-number](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0537-complex-number-multiplication](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0537-complex-number-multiplication) |
 | [0633-sum-of-square-numbers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1248-count-number-of-nice-subarrays) |
@@ -647,6 +648,7 @@
 | [0342-power-of-four](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1310-xor-queries-of-a-subarray](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/1310-xor-queries-of-a-subarray) |
 ## Memoization
 |  |
@@ -750,6 +752,7 @@
 | [0563-binary-tree-tilt](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0563-binary-tree-tilt) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
@@ -829,6 +832,7 @@
 | [0547-number-of-provinces](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0743-network-delay-time) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0785-is-graph-bipartite](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/0785-is-graph-bipartite) |
