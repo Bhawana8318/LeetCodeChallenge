@@ -1,28 +1,21 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        vector<int> ans;
+        unordered_set<int> st;
 
-        for (int i = 0; i < bulbs.size(); i++) {
-            int count = 0;
-
-            // Count frequency of current bulb
-            for (int j = 0; j < bulbs.size(); j++) {
-                if (bulbs[i] == bulbs[j]) {
-                    count++;
-                }
+        for (int x : bulbs) {
+            if (st.count(x)) {
+                st.erase(x);   // ON → OFF
             }
-
-            // Odd frequency means ON
-            if (count % 2 == 1) {
-                // Avoid adding duplicates
-                if (find(ans.begin(), ans.end(), bulbs[i]) == ans.end()) {
-                    ans.push_back(bulbs[i]);
-                }
+            else {
+                st.insert(x);  // OFF → ON
             }
         }
 
+        vector<int> ans(st.begin(), st.end());
+
         sort(ans.begin(), ans.end());
+
         return ans;
     }
 };
