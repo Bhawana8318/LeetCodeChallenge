@@ -281,6 +281,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -447,6 +448,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -960,6 +962,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2460-apply-operations-to-an-array](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Bhawana8318/75DaysLeetCodeChallenge/tree/master/3894-traffic-signal-color) |
 ## Game Theory
 |  |
 | ------- |
